@@ -248,6 +248,7 @@
             $(this).addClass('active');
          });   
 
+         // Image slider
          $(function() {
             $.getJSON('images.json')
             .done(function(data) {
@@ -270,6 +271,7 @@
             });
          });
 
+         // RSS Feed
          $.ajax({
             url: 'https://old-mouse-8882.rdicrist.workers.dev/?url=' +
             encodeURIComponent('https://dclibrary.libnet.info/feeds?data=eyJmZWVkVHlwZSI6InJzcyIsImZpbHRlcnMiOnsibG9jYXRpb24iOlsiMjMxOCJdLCJhZ2VzIjpbImFsbCJdLCJ0eXBlcyI6WyJhbGwiXSwidGFncyI6W10sInRlcm0iOiIiLCJkYXlzIjoxfX0='),

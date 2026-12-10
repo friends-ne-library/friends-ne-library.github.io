@@ -1885,7 +1885,7 @@ header {
 }
 
 #myCarousel {
-    height: 80vh;
+    height: 60vh;
     /* display: flex; */
     justify-content: center;
     align-items: center;
@@ -1899,7 +1899,7 @@ header {
     display: block;
     margin: auto;
     width: auto; 
-    height: 80vh;
+    height: 60vh;
     object-fit: scale-down;
 }
 
