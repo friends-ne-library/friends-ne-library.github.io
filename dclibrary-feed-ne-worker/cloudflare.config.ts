@@ -1,4 +1,4 @@
-import { bindings, defineConfig } from "cf/config";
+import { defineConfig } from "cf/config";
 import * as entrypoint from "./src/index.ts" with { type: "cf-worker" };
 
 export default defineConfig({
@@ -12,8 +12,6 @@ export default defineConfig({
 			traces: { enabled: true, headSamplingRate: 0.05 },
 			issues: { enabled: true },
 		},
-		env: {
-			WORLD: bindings.text("World"),
-		},
+		env: {},
 	},
 });
